@@ -1,0 +1,26 @@
+ Answers to Follow-up Questions 
+
+B1. Which events raised exceptions and which exception was raised by each? 
+Which slot did HP14E5555 finally get? 
+
+1. At 10:00, HP14E5555 tried to park when all three car slots were occupied. The 
+program raised LotFullError.
+
+2. At 10:05, HP14A1111 tried to park again even though it 
+was already parked. The program raised DuplicateEntryError. 
+
+3. At 12:00, HP14Z9999 tried to exit, but it was not present in the parking dictionary. The 
+program raised VehicleNotFoundError. 
+
+After HP14A1111 exited, slot C1 became free. HP14E5555 parked at 11:25 and received 
+slot C1. 
+
+B2. Show the fee calculation for HP14C3333 (09:30 to 13:31). What is the total 
+revenue collected?
+ 
+Entry time = 09:30; exit time = 13:31. 
+Duration = 4 hours 1 minute = 241 minutes. 
+Billed hours = ceil(241 ÷ 60) = 5 hours. 
+Car rate = Rs. 30 per hour. 
+Fee for HP14C3333 = 5 × 30 = Rs. 150. 
+Total revenue = Rs. 90 + Rs. 10 + Rs. 150 = Rs. 250.

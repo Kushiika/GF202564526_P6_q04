@@ -1,0 +1,24 @@
+The following prompt was used to describe the project requirements and the assistance 
+needed while developing the solution. 
+
+I am working on a Python Application Programming practical project titled Multi-Level 
+Parking Lot Manager. 
+
+I need to develop a Python program using Object-Oriented Programming concepts. The 
+solution should include a 
+"ParkingLot" class, sets to manage available parking slots, dictionaries to store parked 
+vehicle details, and custom exception handling for situations such as duplicate entries, 
+unavailable parking slots, and vehicles that are not found. 
+The program should also calculate parking charges based on the vehicle type and parking 
+duration. Time should be handled in HH:MM format, with partial hours rounded up using 
+"math.ceil()" and a minimum charge of one hour. 
+
+Please help me develop the solution in a structured manner while following the exact 
+requirements and event sequence provided in my practical question. Keep the 
+implementation appropriate with meaningful variable names, simple logic, and relevant 
+comments. 
+
+I would also like to understand the purpose of each major section of the code, verify the 
+program output using the given test cases, and derive the answers to the follow-up 
+questions from the actual execution results. 
+The final solution should be properly organised and executable
